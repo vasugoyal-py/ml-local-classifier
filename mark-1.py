@@ -57,4 +57,5 @@ y_pred = model.predict(X_test)
 #Find MSE
 print(classification_report(y_test, y_pred))
 
-print("noob")
+#apple is tasty
+print("done")
